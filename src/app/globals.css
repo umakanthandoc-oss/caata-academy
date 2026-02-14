@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-navy: #0f172a;
+  --brand-gold: #b89b5e;
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+}
+
+html:focus-within {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: var(--brand-gold);
+  color: var(--brand-navy);
+}
